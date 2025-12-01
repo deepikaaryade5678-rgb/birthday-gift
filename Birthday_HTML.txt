@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: "Poppins", sans-serif;
+        overflow: hidden;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        width: 85%;
+        max-width: 420px;
+        text-align: center;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        animation: pop 0.8s ease;
+    }
+
+    @keyframes pop {
+        from { transform: scale(0.6); opacity: 0; }
+        to { transform: scale(1); opacity: 1;}
+    }
+
+    .heart {
+        font-size: 50px;
+        animation: heartbeat 1.4s infinite;
+        color: #ff4f70;
+    }
+
+    @keyframes heartbeat {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.3); }
+        100% { transform: scale(1); }
+    }
+
+    h1 {
+        color: #ff4f70;
+        margin-bottom: 10px;
+        animation: fade 2s;
+    }
+
+    @keyframes fade {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    p {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+    <h1>Happy Birthday!</h1>
+    <p>
+        This is a special message<br>
+        just for you… 🎉<br><br>
+        May your day be filled with<br>
+        happiness, laughter and love.<br><br>
+        — From Your Special Friend 💛
+    </p>
+</div>
+
+</body>
+</html>
